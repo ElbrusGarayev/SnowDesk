@@ -1,0 +1,32 @@
+{
+  "id": "NewYorkWinter",
+  "title": "New York Winter",
+  "summary": "Yellow cabs, steam and a thousand lit windows on a snowy Manhattan night.",
+  "hour": 21,
+  "weather": "gentleSnow",
+  "camera": {
+    "eye": [
+      -1.2,
+      3.4,
+      16
+    ],
+    "target": [
+      0.3,
+      5.2,
+      -10
+    ],
+    "fov": 46
+  },
+  "arc": {
+    "start": -160,
+    "end": 60,
+    "height": 48
+  },
+  "fog": 0.0034,
+  "exposure": 0.95,
+  "saturation": 1.05,
+  "vignette": 0.6,
+  "warmth": 0.08,
+  "aurora": 0,
+  "shafts": 0
+}

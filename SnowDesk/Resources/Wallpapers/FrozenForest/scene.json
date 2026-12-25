@@ -1,0 +1,32 @@
+{
+  "id": "FrozenForest",
+  "title": "Frozen Forest",
+  "summary": "Morning sun breaking through snow-laden pines beside a mountain river.",
+  "hour": 8,
+  "weather": "lightSnow",
+  "camera": {
+    "eye": [
+      0.3,
+      2.5,
+      12
+    ],
+    "target": [
+      0.2,
+      3.1,
+      0
+    ],
+    "fov": 44
+  },
+  "arc": {
+    "start": -34,
+    "end": 60,
+    "height": 34
+  },
+  "fog": 0.0048,
+  "exposure": 1.12,
+  "saturation": 1.02,
+  "vignette": 0.5,
+  "warmth": 0.06,
+  "aurora": 0,
+  "shafts": 1
+}

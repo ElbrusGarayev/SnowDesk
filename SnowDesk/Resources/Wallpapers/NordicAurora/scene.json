@@ -1,0 +1,32 @@
+{
+  "id": "NordicAurora",
+  "title": "Nordic Aurora",
+  "summary": "Curtains of green and violet light over a frozen Arctic lake.",
+  "hour": 22.5,
+  "weather": "clear",
+  "camera": {
+    "eye": [
+      0,
+      2.3,
+      12
+    ],
+    "target": [
+      0,
+      5.6,
+      -12
+    ],
+    "fov": 50
+  },
+  "arc": {
+    "start": -140,
+    "end": -60,
+    "height": 30
+  },
+  "fog": 0.0016,
+  "exposure": 1.05,
+  "saturation": 1.12,
+  "vignette": 0.45,
+  "warmth": -0.12,
+  "aurora": 1,
+  "shafts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "id": "WinterKyoto",
+  "title": "Winter Kyoto",
+  "summary": "Paper lanterns and a red torii at dusk, a stream slipping under a small wooden bridge.",
+  "hour": 18.2,
+  "weather": "lightSnow",
+  "camera": {
+    "eye": [
+      0.2,
+      2.5,
+      12
+    ],
+    "target": [
+      -0.2,
+      2.1,
+      0
+    ],
+    "fov": 42
+  },
+  "arc": {
+    "start": -120,
+    "end": 130,
+    "height": 36
+  },
+  "fog": 0.0075,
+  "exposure": 1.0,
+  "saturation": 1.1,
+  "vignette": 0.6,
+  "warmth": 0.25,
+  "aurora": 0,
+  "shafts": 0
+}
